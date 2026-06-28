@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Tic Tac Toe</h1>
+      <p class="subtitle">X vs O — primul la 3 pe linie câștigă!</p>
+    </header>
+
+    <div class="mode-selector">
+      <button class="mode-btn active" data-mode="pvp">2 Jucători</button>
+      <button class="mode-btn" data-mode="cpu">vs Computer</button>
+    </div>
+
+    <div class="scoreboard">
+      <div class="score-card x-score">
+        <span class="score-label">X</span>
+        <span class="score-value" id="score-x">0</span>
+      </div>
+      <div class="score-card draw-score">
+        <span class="score-label">Egal</span>
+        <span class="score-value" id="score-draw">0</span>
+      </div>
+      <div class="score-card o-score">
+        <span class="score-label">O</span>
+        <span class="score-value" id="score-o">0</span>
+      </div>
+    </div>
+
+    <div class="status" id="status">Rândul lui X</div>
+
+    <div class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="new-game">Joc nou</button>
+      <button class="btn btn-secondary" id="reset-scores">Resetează scor</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
